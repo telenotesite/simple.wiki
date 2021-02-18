@@ -1,4 +1,4 @@
-# TELENOTE.SITE API Documentation
+# TELENOTE.SITE API Documentation (English version)
 
 ## Authorization
 
