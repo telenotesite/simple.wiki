@@ -1,9 +1,9 @@
 # TELENOTE.SITE API Documentation (Russian version)
 
-## Авторизация
+## Authorization
 
-## Отправка сообщения
+## SendMessage
 
-## Чтение статуса сообщения
+## ReadMessage
 
-## Чтение списка сообщений (постранично все сообщения пользователя)
+## ReadMessageList
